@@ -1,5 +1,9 @@
 # Missions — The Plumbers
 
+> 🚀 **Mission 001 Resolvida:** A implementação do portão de validação de dados, suíte de testes e justificativas técnicas completas estão disponíveis em [`missions/001-arquivo-quebrado/`](missions/001-arquivo-quebrado/).
+> - **Como rodar:** `python missions/001-arquivo-quebrado/portao.py missions/001-arquivo-quebrado/dados/pedidos_2026-08-01.csv`
+> - **Como testar:** `python -m unittest missions/001-arquivo-quebrado/test_portao.py`
+
 Casos reais de engenharia de dados e engenharia agêntica. Você resolve, entrega no Git, e recebe uma revisão contra um critério escrito.
 
 Este repositório contém **os enunciados**. A revisão, a rubrica e as notas ficam em um repositório privado — o que você vê aqui é tudo que você precisa para resolver, e nada do que decide a nota.
